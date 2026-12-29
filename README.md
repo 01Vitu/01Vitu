@@ -1,36 +1,75 @@
-# Victor de Oliveira
+<img width="100%" src="./assets/profile.svg" alt="Victor de Oliveira — Data Engineering, Machine Learning and Applied Research">
 
-**Data Engineering · Machine Learning · Applied Research**  
-Computer Science student at Universidade Federal do Ceará (UFC) · Fortaleza, Brazil
+<p align="center">
+  <strong>Computer Science at Universidade Federal do Ceará (UFC)</strong> · Fortaleza, Brazil
+</p>
 
-I build data pipelines and interactive dashboards in Python and SQL. My research explores how matrix and tensor decompositions can help detect atrial fibrillation in ECG signals.
+I build data pipelines and interactive dashboards with Python and SQL. My research explores how matrix and tensor decompositions can help detect atrial fibrillation in ECG signals.
 
-## Selected projects
+## 🛠️ Tech stack
 
-### [Brazilian highway safety dashboard](https://github.com/01Vitu/prf-sinistros-analise)
+<p align="center">
+  <img width="78%" src="https://skillicons.dev/icons?i=python,postgres,sklearn,docker,git,linux,c,js,vscode&amp;theme=dark" alt="Python, PostgreSQL, scikit-learn, Docker, Git, Linux, C, JavaScript and VS Code">
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Apache%20Airflow-1A1B27?style=for-the-badge&amp;logo=apacheairflow&amp;logoColor=61DAFB" alt="Apache Airflow">
+  <img src="https://img.shields.io/badge/DuckDB-1A1B27?style=for-the-badge&amp;logo=duckdb&amp;logoColor=FFF000" alt="DuckDB">
+  <img src="https://img.shields.io/badge/Streamlit-1A1B27?style=for-the-badge&amp;logo=streamlit&amp;logoColor=FF4B4B" alt="Streamlit">
+  <img src="https://img.shields.io/badge/Plotly-1A1B27?style=for-the-badge&amp;logo=plotly&amp;logoColor=A78BFA" alt="Plotly">
+</p>
 
-Which stretches of federal highway warrant closer investigation? This dashboard maps **2.26 million reported crashes** across Brazil and ranks road segments by crash frequency and severity.
+## 🔭 Selected projects
 
-`DuckDB` · `Parquet` · `Streamlit` · `Plotly`
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### [Retail data pipeline](https://github.com/01Vitu/retail-data-pipeline)
+### 🗺️ [Highway safety dashboard](https://github.com/01Vitu/prf-sinistros-analise)
 
-An Airflow pipeline ingests, transforms and validates **541,000 retail transaction records**. Docker Compose packages the workflow so it can run locally.
+Maps **2.26 million crashes** across Brazil and ranks highway segments by crash frequency and severity.
 
-`Python` · `PostgreSQL` · `Apache Airflow` · `Docker`
+`DuckDB` `Streamlit` `Plotly`
 
-### [Customer churn prediction](https://github.com/01Vitu/churn-prediction-ml)
+</td>
+<td width="50%" valign="top">
 
-A dashboard estimates which customers are likely to cancel their subscriptions. SHAP explanations show which factors influence each prediction.
+### 🛒 [Retail data pipeline](https://github.com/01Vitu/retail-data-pipeline)
 
-`scikit-learn` · `SHAP` · `Streamlit`
+Ingests, transforms and validates **541,000 transaction records** in a reproducible Airflow workflow.
 
-### [Atrial fibrillation detection from ECG signals](https://github.com/01Vitu/AFib-Tensor-ECG-Research)
+`PostgreSQL` `Airflow` `Docker`
 
-Ongoing research into how representative heartbeats can be used to detect atrial fibrillation. The project explores singular value decomposition and Hankel-based tensor decomposition on the CODE-15% dataset.
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-`Python` · `Signal processing` · `Numerical linear algebra`
+### 📉 [Customer churn prediction](https://github.com/01Vitu/churn-prediction-ml)
 
----
+Estimates cancellation risk and shows which factors drive each customer’s prediction.
 
-[Explore all repositories →](https://github.com/01Vitu?tab=repositories)
+`scikit-learn` `SHAP` `Streamlit`
+
+</td>
+<td valign="top">
+
+### 🫀 [ECG signal research](https://github.com/01Vitu/AFib-Tensor-ECG-Research)
+
+Explores atrial fibrillation detection using representative heartbeats from the CODE-15% dataset.
+
+`Python` `SVD` `Hankel-BTD`
+
+</td>
+</tr>
+</table>
+
+<p align="center"><a href="https://github.com/01Vitu?tab=repositories">Explore all repositories →</a></p>
+
+## 📊 GitHub activity
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=01Vitu&amp;theme=tokyonight" alt="GitHub stars, commits, pull requests, issues and contributions">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=01Vitu&amp;theme=tokyonight" alt="Top languages by repository">
+  <br>
+  <img width="99%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=01Vitu&amp;theme=tokyonight" alt="GitHub contribution history">
+</p>
