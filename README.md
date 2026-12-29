@@ -1,6 +1,10 @@
 <img width="100%" src="./assets/victor.svg" alt="Victor de Oliveira — Data Engineering, Machine Learning and Applied Research">
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/victor-de-oliveira-532b66236/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+</p>
+
+<p align="center">
   <strong>Computer Science at Universidade Federal do Ceará (UFC)</strong> · Fortaleza, Brazil
 </p>
 
