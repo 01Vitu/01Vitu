@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="232" viewBox="0 0 1080 232">
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#101528"/><stop offset="1" stop-color="#242345"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#73f2d3"/><stop offset=".55" stop-color="#7dcfff"/><stop offset="1" stop-color="#bb9af7"/></linearGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.4" fill="#a9bcff" opacity=".24"/></pattern>
+</defs>
+<rect width="1080" height="232" rx="20" fill="url(#bg)"/>
+<rect x="640" width="440" height="232" rx="20" fill="url(#dots)"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="48" y="56" font-size="18" font-family="monospace" letter-spacing="3" fill="#73f2d3">@01VITU</text>
+<text x="44" y="130" font-size="64" font-weight="bold" letter-spacing="-2" fill="#f4f6ff">Victor de Oliveira</text>
+<text x="48" y="181" font-size="21" fill="#b9ccff">Data Engineering  ·  Machine Learning  ·  Applied Research</text>
+</g>
+<g fill="none" stroke="url(#line)" stroke-linejoin="round" stroke-linecap="round">
+<path transform="translate(0 0)" opacity="1" stroke-width="4" d="M680 116 H712 Q726 116 736 103 T756 104 T780 116 H805 L815 133 832 36 850 177 865 116 H885 C913 116 913 78 938 89 S958 116 980 116 H1030"/>
+<path transform="translate(4 6)" opacity="0.23800000000000002" stroke-width="2" d="M680 116 H712 Q726 116 736 103 T756 104 T780 116 H805 L815 133 832 36 850 177 865 116 H885 C913 116 913 78 938 89 S958 116 980 116 H1030"/>
+<path transform="translate(8 12)" opacity="0.21600000000000003" stroke-width="2" d="M680 116 H712 Q726 116 736 103 T756 104 T780 116 H805 L815 133 832 36 850 177 865 116 H885 C913 116 913 78 938 89 S958 116 980 116 H1030"/>
+<path transform="translate(12 18)" opacity="0.194" stroke-width="2" d="M680 116 H712 Q726 116 736 103 T756 104 T780 116 H805 L815 133 832 36 850 177 865 116 H885 C913 116 913 78 938 89 S958 116 980 116 H1030"/>
+<path transform="translate(16 24)" opacity="0.17200000000000001" stroke-width="2" d="M680 116 H712 Q726 116 736 103 T756 104 T780 116 H805 L815 133 832 36 850 177 865 116 H885 C913 116 913 78 938 89 S958 116 980 116 H1030"/>
+<path transform="translate(20 30)" opacity="0.15000000000000002" stroke-width="2" d="M680 116 H712 Q726 116 736 103 T756 104 T780 116 H805 L815 133 832 36 850 177 865 116 H885 C913 116 913 78 938 89 S958 116 980 116 H1030"/>
+<path transform="translate(24 36)" opacity="0.128" stroke-width="2" d="M680 116 H712 Q726 116 736 103 T756 104 T780 116 H805 L815 133 832 36 850 177 865 116 H885 C913 116 913 78 938 89 S958 116 980 116 H1030"/>
+<path transform="translate(28 42)" opacity="0.10600000000000001" stroke-width="2" d="M680 116 H712 Q726 116 736 103 T756 104 T780 116 H805 L815 133 832 36 850 177 865 116 H885 C913 116 913 78 938 89 S958 116 980 116 H1030"/>
+<path transform="translate(32 48)" opacity="0.08400000000000002" stroke-width="2" d="M680 116 H712 Q726 116 736 103 T756 104 T780 116 H805 L815 133 832 36 850 177 865 116 H885 C913 116 913 78 938 89 S958 116 980 116 H1030"/>
+<path transform="translate(36 54)" opacity="0.06200000000000003" stroke-width="2" d="M680 116 H712 Q726 116 736 103 T756 104 T780 116 H805 L815 133 832 36 850 177 865 116 H885 C913 116 913 78 938 89 S958 116 980 116 H1030"/>
+</g><circle cx="680" cy="116" r="6" fill="#73f2d3"/><circle cx="1030" cy="116" r="6" fill="#bb9af7"/></svg>
