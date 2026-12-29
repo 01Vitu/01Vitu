@@ -2,13 +2,14 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/victor-de-oliveira-532b66236/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:victor.oliveira2049b@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail" title="victor.oliveira2049b@gmail.com"></a>
 </p>
 
 <p align="center">
   <strong>Computer Science at Universidade Federal do Ceará (UFC)</strong> · Fortaleza, Brazil
 </p>
 
-I build data pipelines and interactive dashboards with Python and SQL. My research explores how matrix and tensor decompositions can help detect atrial fibrillation in ECG signals.
+I build data pipelines and interactive dashboards with Python and SQL.
 
 ## 🛠️ Tech stack
 
