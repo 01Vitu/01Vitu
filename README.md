@@ -1,5 +1,3 @@
-<img width="100%" src="./assets/profile.svg" alt="Victor de Oliveira — Data Engineering, Machine Learning and Applied Research">
-
 <p align="center">
   <strong>Computer Science at Universidade Federal do Ceará (UFC)</strong> · Fortaleza, Brazil
 </p>
