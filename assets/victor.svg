@@ -1,0 +1,39 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+<title>Victor de Oliveira</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#103756"/><stop offset=".37" stop-color="#10182f"/><stop offset=".64" stop-color="#151830"/><stop offset="1" stop-color="#392769"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#86f6ed"/><stop offset=".46" stop-color="#f2f7ff"/><stop offset="1" stop-color="#d6bcff"/></linearGradient>
+<clipPath id="frame"><rect width="1200" height="260" rx="22"/></clipPath>
+<g id="rings"><ellipse cx="-35" cy="130" rx="120" ry="191" transform="rotate(-42 -35 130)" opacity="0.620"/>
+<ellipse cx="-31" cy="130" rx="123" ry="191" transform="rotate(-39 -31 130)" opacity="0.601"/>
+<ellipse cx="-27" cy="130" rx="126" ry="191" transform="rotate(-36 -27 130)" opacity="0.582"/>
+<ellipse cx="-23" cy="130" rx="129" ry="191" transform="rotate(-33 -23 130)" opacity="0.563"/>
+<ellipse cx="-19" cy="130" rx="132" ry="191" transform="rotate(-30 -19 130)" opacity="0.544"/>
+<ellipse cx="-15" cy="130" rx="135" ry="191" transform="rotate(-27 -15 130)" opacity="0.525"/>
+<ellipse cx="-11" cy="130" rx="138" ry="191" transform="rotate(-24 -11 130)" opacity="0.506"/>
+<ellipse cx="-7" cy="130" rx="141" ry="191" transform="rotate(-21 -7 130)" opacity="0.487"/>
+<ellipse cx="-3" cy="130" rx="144" ry="191" transform="rotate(-18 -3 130)" opacity="0.468"/>
+<ellipse cx="1" cy="130" rx="147" ry="191" transform="rotate(-15 1 130)" opacity="0.449"/>
+<ellipse cx="5" cy="130" rx="150" ry="191" transform="rotate(-12 5 130)" opacity="0.430"/>
+<ellipse cx="9" cy="130" rx="153" ry="191" transform="rotate(-9 9 130)" opacity="0.411"/>
+<ellipse cx="13" cy="130" rx="156" ry="191" transform="rotate(-6 13 130)" opacity="0.392"/>
+<ellipse cx="17" cy="130" rx="159" ry="191" transform="rotate(-3 17 130)" opacity="0.373"/>
+<ellipse cx="21" cy="130" rx="162" ry="191" transform="rotate(0 21 130)" opacity="0.354"/>
+<ellipse cx="25" cy="130" rx="165" ry="191" transform="rotate(3 25 130)" opacity="0.335"/>
+<ellipse cx="29" cy="130" rx="168" ry="191" transform="rotate(6 29 130)" opacity="0.316"/>
+<ellipse cx="33" cy="130" rx="171" ry="191" transform="rotate(9 33 130)" opacity="0.297"/>
+<ellipse cx="37" cy="130" rx="174" ry="191" transform="rotate(12 37 130)" opacity="0.278"/>
+<ellipse cx="41" cy="130" rx="177" ry="191" transform="rotate(15 41 130)" opacity="0.259"/>
+<ellipse cx="45" cy="130" rx="180" ry="191" transform="rotate(18 45 130)" opacity="0.240"/>
+<ellipse cx="49" cy="130" rx="183" ry="191" transform="rotate(21 49 130)" opacity="0.221"/>
+<ellipse cx="53" cy="130" rx="186" ry="191" transform="rotate(24 53 130)" opacity="0.202"/>
+<ellipse cx="57" cy="130" rx="189" ry="191" transform="rotate(27 57 130)" opacity="0.183"/></g>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="260" fill="url(#bg)"/>
+<g stroke-width="1.6" fill="none"><use xlink:href="#rings" stroke="#56ebef"/><use xlink:href="#rings" transform="translate(1200 260) rotate(180)" stroke="#c698ff"/></g>
+<g text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif">
+<text x="600" y="61" font-family="monospace" font-size="20" letter-spacing="5" fill="#93ddf7">@01VITU</text>
+<text x="600" y="149" font-size="74" font-weight="bold" letter-spacing="-3" fill="url(#ink)">Victor de Oliveira</text>
+<text x="600" y="205" font-size="23" fill="#d5def6">Data Engineering  ·  Machine Learning  ·  Applied Research</text>
+</g></g></svg>
