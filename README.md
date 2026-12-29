@@ -9,8 +9,6 @@
   <strong>Computer Science at Universidade Federal do Ceará (UFC)</strong> · Fortaleza, Brazil
 </p>
 
-I build data pipelines and interactive dashboards with Python and SQL.
-
 ## 🛠️ Tech stack
 
 <p align="center">
